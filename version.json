@@ -1,5 +1,5 @@
 {
- "version": "1.7",
- "sha256": "783c958ff51a654285fbf1e23e15be889877bc3c3b45f49aa07c6692b72d7e25",
- "notes": "Musician photos."
+ "version": "1.8",
+ "sha256": "4ecbd195f583a4998932130236ab69bdb1b754fecc0860c20ef7c0f969d8e6ad",
+ "notes": "Show files: save, load, export and import."
 }
