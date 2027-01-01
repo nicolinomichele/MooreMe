@@ -1,5 +1,5 @@
 {
- "version": "1.9",
- "sha256": "7cc34da774d64e59b53ae5cd72b0b570f0a59196e67a8e769f83d78b07c61b8a",
- "notes": "New Songs page for the setlist, and show files."
+ "version": "2.0",
+ "sha256": "9b02cc9bffed863f93d84b410322e6c5d92180d49f14c22d1ff60bec5abcb371",
+ "notes": "Done tracks blink green until the song changes."
 }
