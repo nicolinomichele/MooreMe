@@ -1,5 +1,5 @@
 {
- "version": "1.6",
- "sha256": "3ec88ad69a6857d74af6f867b7277d5f853911cf16b04294f0e4098877357dd8",
- "notes": "Update button, green DONE screen, tracks for each musician."
+ "version": "1.7",
+ "sha256": "783c958ff51a654285fbf1e23e15be889877bc3c3b45f49aa07c6692b72d7e25",
+ "notes": "Musician photos."
 }
