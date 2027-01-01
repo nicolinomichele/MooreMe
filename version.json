@@ -1,5 +1,5 @@
 {
- "version": "1.8",
- "sha256": "4ecbd195f583a4998932130236ab69bdb1b754fecc0860c20ef7c0f969d8e6ad",
- "notes": "Show files: save, load, export and import."
+ "version": "1.9",
+ "sha256": "7cc34da774d64e59b53ae5cd72b0b570f0a59196e67a8e769f83d78b07c61b8a",
+ "notes": "New Songs page for the setlist, and show files."
 }
